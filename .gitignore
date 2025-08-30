@@ -1,0 +1,70 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Configuration files with secrets
+configs/config.yaml
+configs/*.yaml
+!configs/config.example.yaml
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python additional
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Docker
+.dockerignore
+
+# Development databases
+*.db
+*.sqlite
+*.sqlite3
+
+# MLflow artifacts (if storing locally)
+mlruns/
+artifacts/
+
+# Airflow logs and metadata
+airflow/logs/
+airflow/dags/__pycache__/
+airflow/plugins/__pycache__/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+*.bak*
+*config.yaml

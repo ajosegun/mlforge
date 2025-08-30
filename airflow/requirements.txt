@@ -1,0 +1,59 @@
+# ML and Data Processing
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+catboost
+lightgbm
+prophet
+statsmodels
+pyspark
+
+# MLflow for experiment tracking
+mlflow
+boto3
+
+# Data validation
+pandera
+
+# Feature engineering
+category-encoders
+
+# Model serving and API
+fastapi
+uvicorn
+pydantic
+httpx
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Database connections
+sqlalchemy
+psycopg2-binary
+# pymongo
+
+# Cloud storage
+s3fs
+
+# Testing
+pytest
+
+# Additional utilities
+apache-airflow
+python-dotenv
+pyyaml
+joblib
+optuna
+shap==0.48.0
+holidays
+kafka-python
+tqdm
+tqdm-joblib
+loguru
+
+# UI
+# streamlit
